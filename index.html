@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello World – Beyond Network Administration</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+      border-bottom: 2px solid #38bdf8;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #38bdf8;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 0.75rem;
+      font-size: 1.1rem;
+      color: #94a3b8;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .intro {
+      background: #1e293b;
+      border-left: 4px solid #38bdf8;
+      border-radius: 8px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 2.5rem;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #cbd5e1;
+    }
+
+    h2.section-title {
+      font-size: 1.6rem;
+      color: #f1f5f9;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid #334155;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: #38bdf8;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #94a3b8;
+      line-height: 1.65;
+    }
+
+    .comparison {
+      background: #1e293b;
+      border-radius: 12px;
+      border: 1px solid #334155;
+      overflow: hidden;
+      margin-bottom: 3rem;
+    }
+
+    .comparison table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .comparison th {
+      background: #0f172a;
+      padding: 1rem 1.25rem;
+      text-align: left;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #38bdf8;
+    }
+
+    .comparison td {
+      padding: 0.9rem 1.25rem;
+      border-top: 1px solid #334155;
+      font-size: 0.95rem;
+      color: #cbd5e1;
+    }
+
+    .comparison tr:hover td {
+      background: #243147;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .tag.high   { background: #14532d; color: #86efac; }
+    .tag.medium { background: #78350f; color: #fcd34d; }
+    .tag.low    { background: #7f1d1d; color: #fca5a5; }
+
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, #1e3a5f, #1e293b);
+      border: 1px solid #38bdf8;
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .cta h3 {
+      font-size: 1.5rem;
+      color: #f1f5f9;
+      margin-bottom: 0.75rem;
+    }
+
+    .cta p {
+      color: #94a3b8;
+      margin-bottom: 1.5rem;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 0.75rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+
+    .btn:hover { background: #7dd3fc; }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #475569;
+      font-size: 0.85rem;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hello World</h1>
+    <p>Thinking beyond network administration? Here are compelling reasons to explore a new career path.</p>
+  </header>
+
+  <main>
+
+    <div class="intro">
+      Network administration is a solid career — but the industry is evolving fast. Automation, cloud infrastructure,
+      and AI are reshaping what "keeping the lights on" looks like. If you've been feeling the itch to pivot, you're
+      not alone. Below are the top reasons to consider making a change, plus career paths worth exploring.
+    </div>
+
+    <h2 class="section-title">Top Reasons to Make the Switch</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">&#x1F916;</div>
+        <h3>Automation Is Taking Over</h3>
+        <p>Software-defined networking (SDN) and network automation tools are replacing many traditional admin tasks.
+           Pivoting into DevOps or cloud engineering lets you ride that wave instead of being replaced by it.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">&#x1F4B0;</div>
+        <h3>Higher Earning Potential</h3>
+        <p>Roles like cloud architect, cybersecurity engineer, and software developer often command significantly
+           higher salaries than traditional network admin positions, especially at mid-career and beyond.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">&#x1F525;</div>
+        <h3>Burnout & On-Call Fatigue</h3>
+        <p>24/7 on-call rotations, emergency outages, and relentless ticket queues can grind anyone down. Many
+           adjacent careers offer better work-life balance and fewer "3 AM the router is down" moments.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">&#x1F310;</div>
+        <h3>Remote Work Opportunities</h3>
+        <p>Software engineering, cybersecurity analysis, and cloud roles are far more remote-friendly than
+           jobs that require physical access to hardware and on-site data centers.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">&#x1F9E0;</div>
+        <h3>Intellectual Growth</h3>
+        <p>If you've mastered your current role and stopped learning, that's a sign. Fields like machine learning
+           engineering, security research, or full-stack development offer a steeper, more stimulating growth curve.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">&#x1F4C8;</div>
+        <h3>Job Market Trends</h3>
+        <p>The U.S. Bureau of Labor Statistics projects slower-than-average growth for network admin roles, while
+           cybersecurity, cloud, and software development are among the fastest-growing tech fields through 2032.</p>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">Career Paths Worth Exploring</h2>
+
+    <div class="comparison">
+      <table>
+        <thead>
+          <tr>
+            <th>Career Path</th>
+            <th>Skills Overlap</th>
+            <th>Avg. Salary (US)</th>
+            <th>Growth Demand</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cloud Engineer / Architect</td>
+            <td>Networking fundamentals, routing, VPNs</td>
+            <td>$130k – $170k</td>
+            <td><span class="tag high">High</span></td>
+          </tr>
+          <tr>
+            <td>Cybersecurity Analyst</td>
+            <td>Firewalls, protocols, threat detection</td>
+            <td>$100k – $145k</td>
+            <td><span class="tag high">High</span></td>
+          </tr>
+          <tr>
+            <td>DevOps / Site Reliability Engineer</td>
+            <td>Infrastructure, Linux, automation</td>
+            <td>$125k – $165k</td>
+            <td><span class="tag high">High</span></td>
+          </tr>
+          <tr>
+            <td>IT Project Manager</td>
+            <td>Systems knowledge, vendor management</td>
+            <td>$95k – $130k</td>
+            <td><span class="tag medium">Medium</span></td>
+          </tr>
+          <tr>
+            <td>Software Developer</td>
+            <td>Scripting, automation, APIs</td>
+            <td>$110k – $160k</td>
+            <td><span class="tag high">High</span></td>
+          </tr>
+          <tr>
+            <td>Data Engineer</td>
+            <td>Pipelines, infrastructure, SQL</td>
+            <td>$120k – $160k</td>
+            <td><span class="tag high">High</span></td>
+          </tr>
+          <tr>
+            <td>Technical Sales / Solutions Engineer</td>
+            <td>Deep product/network knowledge</td>
+            <td>$110k – $180k</td>
+            <td><span class="tag medium">Medium</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta">
+      <h3>Ready to Explore Your Options?</h3>
+      <p>Your existing skills in networking, systems, and troubleshooting are a strong foundation —
+         many of these paths require less retraining than you'd expect.</p>
+      <a class="btn" href="https://www.bls.gov/ooh/computer-and-information-technology/" target="_blank" rel="noopener">
+        Explore BLS Career Data
+      </a>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Hello World Career Guide &mdash; Built with curiosity and a willingness to change.
+  </footer>
+
+</body>
+</html>
